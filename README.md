@@ -7,6 +7,8 @@
 Windows 右键菜单批量无损旋转视频：顺时针 / 逆时针 90°、180°、复位。  
 Batch lossless video rotation straight from the Windows right-click menu.
 
+![界面预览 · Screenshot](docs/screenshot.png)
+
 [中文](#中文) · [English](#english)
 
 ---
